@@ -6,7 +6,7 @@ export const LANDING_CTA = {
   [ACCOUNT_TYPES.SUPPLIER.value]: "لوحة المورد ←",
 };
 
-// هنا وصف رسمة الواجهة لقارئ الشاشة
+//   عشان م انسى هذا وصف رسمة الواجهة لقارئ الشاشة
 export const LANDING_ART = {
   LABEL: "المورد يسلّم البضاعة للأسرة المنتجة عن طريق مكسب",
 };

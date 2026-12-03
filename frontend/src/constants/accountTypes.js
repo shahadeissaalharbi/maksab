@@ -1,4 +1,3 @@
-// هنا أنواع الحسابات، وأي نوع جديد ينضاف من هنا بس
 export const ACCOUNT_TYPES = {
   MERCHANT: {
     value: "merchant",
@@ -14,7 +13,7 @@ export const ACCOUNT_TYPES = {
   },
 };
 
-// هنا الأنواع كقائمة عشان أمر عليها، مثل البطاقات في صفحة التسجيل
+// هنا الأنواع كقائمة عشان أمر عليها مثل البطاقات في صفحة التسجيل
 export const ACCOUNT_TYPES_ARRAY = [
   ACCOUNT_TYPES.MERCHANT,
   ACCOUNT_TYPES.SUPPLIER,
