@@ -1,28 +1,23 @@
 import { Link } from "react-router-dom";
-import Logo from "./Logo.jsx";
 import { ROUTES } from "../constants/routes.js";
-import "../styles/AuthV2.css";
 
-// هنا الإطار المشترك لصفحات الدخول والتسجيل والتحقق: شريط علوي فيه الشعار ورجوع، وكرت أبيض في النص
-// showBrand تبقى مقبولة عشان صفحات التسجيل ما تنكسر، لكن التصميم الجديد ما يحتاج القسم الأخضر
-function AuthLayout({ subtitle, title, description, children }) {
+// هنا البانر اللي فوق صفحة التاجر، بنفس هوية صفحة التسجيل
+function Banner() {
   return (
-    <main className="auth-page" dir="rtl">
-      <header className="auth-bar">
-        <Logo />
-        <Link className="auth-back" to={ROUTES.HOME}>
-          رجوع للصفحة
-        </Link>
-      </header>
+    <section className="banner">
+      <div className="banner-circle"></div>
 
-      <section className="auth-box">
-        <p className="auth-tag">{subtitle}</p>
-        <h1>{title}</h1>
-        <p className="auth-sub">{description}</p>
-        {children}
-      </section>
-    </main>
+      <div className="banner-text">
+        <p>مكسب لأعمال أوضح</p>
+        <h2>كل ريال يتوفر في الجملة… مكسب.</h2>
+        <span>موادك وتغليفك بسعر المورد مباشرة، بدون وسيط</span>
+      </div>
+
+      <Link to={ROUTES.CALCULATOR} className="banner-link">
+        مكسبك بالأرقام ←
+      </Link>
+    </section>
   );
 }
 
-export default AuthLayout;
+export default Banner;

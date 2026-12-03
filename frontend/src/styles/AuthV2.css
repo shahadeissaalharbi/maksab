@@ -156,9 +156,7 @@ body:has(.auth-page) {
   text-align: right;
   cursor: pointer;
   font: inherit;
-  transition:
-    border-color 0.25s,
-    background 0.25s;
+  transition: border-color 0.25s, background 0.25s;
 }
 
 .auth-page .account-types button strong {
