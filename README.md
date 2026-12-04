@@ -40,20 +40,37 @@ The team reviewed development progress and discussed completed tasks, challenges
 
 ### 5. Testing & Quality Assurance
 
-Testing and quality assurance were performed to check the functionality and reliability of the MVP.
+Backend automated tests were executed using Pytest to check the functionality and reliability of the application.
 
-The testing process focused on:
+#### Backend Test Results
 
-- Checking the functionality of implemented features.
+| Test Run | Command | Result |
+|---|---|---|
+| Full backend test suite | `py -m pytest -v` | 72 passed, 0 failed |
+| Security tests | `py -m pytest tests/test_security.py -v` | 3 passed, 0 failed |
+
+The full backend test suite completed with **72 passed tests** and **4 warnings**.
+
+The security test suite completed with **3 passed tests** and **3 warnings**.
+
+The warnings included a Flask-Limiter configuration notice indicating that in-memory storage was being used for rate-limit tracking. This did not cause the tests to fail. A persistent storage backend should be configured for production use.
+
+Testing focused on:
+
+- Checking the functionality of implemented backend features.
 - Verifying API responses and backend behavior.
-- Checking database operations.
+- Checking database-related operations.
+- Testing security-related behavior.
 - Identifying and tracking bugs.
-- Reviewing the integration between application components.
+#### Test Execution Screenshots
 
-Development issues and bugs can be tracked through GitHub Issues.
+**Full Backend Test Suite**
 
-**Testing status:** Testing was part of the MVP development process. A separate testing report or test-results document is not linked in this README.
+![Backend Test Results](images/testing/pytest-results.png)
 
+**Security Test Results**
+
+![Security Test Results](images/testing/security-tests.png)
 ### 6. Deliverables
 
 The main project deliverables and resources are available through the following links:
@@ -83,9 +100,10 @@ The team collaborated through GitHub for source code management and Trello for t
 - Enhance the user experience.
 - Improve application performance.
 - Expand testing and quality assurance.
+- Configure persistent storage for Flask-Limiter before production use.
 - Add further features based on user feedback.
 
-  ## Team Members
+## Team Members
 
 | Name | Role |
 |---|---|
